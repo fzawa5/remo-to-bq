@@ -1,0 +1,9 @@
+.gcloudignore
+.git
+.gitignore
+
+LICENSE.txt
+README.md
+sql
+
+#!include:.gitignore
